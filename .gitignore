@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.log
+*.pid
+*.pem
+*.key
+*.token
+*service-account*.json
+firebase-adminsdk*.json
+node_modules/
+.DS_Store
+
+# Private and unnecessary project data
+samples.json
+*.csv
+*backup*
+*before-render*
+*.log
+*.pid

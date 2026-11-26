@@ -1,0 +1,45 @@
+{
+    "model": "RandomForestClassifier",
+    "dataset": "synthetic_microplastic_dataset.csv",
+    "dataset_type": "SYNTHETIC",
+    "laboratory_validated": false,
+    "real_world_accuracy_validated": false,
+    "features": [
+        "phValue",
+        "tdsPPM",
+        "turbidityNTU",
+        "photodiodeSignal"
+    ],
+    "target": "microplastic_label",
+    "total_records": 5000,
+    "training_records": 4000,
+    "testing_records": 1000,
+    "class_distribution": {
+        "0": 2500,
+        "1": 2500
+    },
+    "accuracy": 0.752,
+    "precision": 0.7581967213114754,
+    "recall": 0.74,
+    "f1_score": 0.7489878542510121,
+    "roc_auc": 0.834932,
+    "confusion_matrix": [
+        [
+            382,
+            118
+        ],
+        [
+            130,
+            370
+        ]
+    ],
+    "cross_validation_accuracy_mean": 0.74675,
+    "cross_validation_accuracy_std": 0.006304760106459243,
+    "feature_importance": {
+        "phValue": 0.2066669840645541,
+        "tdsPPM": 0.14834684294972264,
+        "turbidityNTU": 0.2209857172529691,
+        "photodiodeSignal": 0.4240004557327543
+    },
+    "model_file": "random_forest_model.joblib"
+}
